@@ -71,12 +71,12 @@ export default function Page() {
       <section className="hero" id="top" aria-label="Новая коллекция PerWart">
         <img
           className="hero-image"
-          src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image.png-xL7bWNK3M32qUz7sc04HB1F6sZdYYP.webp"
+          src="/PerWart/Hero.png"
           alt="Два редакционных образа новой коллекции в бутике"
         />
         <div className="hero-copy" id="editorial">
           <span className="eyebrow">Коллекция · 2026</span>
-          <h1>Новая форма<br />привычного</h1>
+          <h1>Откажитесь от массмаркета<br />в пользу СВО</h1>
           <a className="hero-link" href="#catalog">Смотреть коллекцию <ArrowUpRight aria-hidden="true" /></a>
         </div>
         <span className="hero-index">01 — 04</span>
